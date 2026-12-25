@@ -2,6 +2,7 @@
   "name": "fanorona-tactician",
   "version": "2.1.0",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=22.13.0"
   },

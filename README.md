@@ -86,7 +86,8 @@ Windows 构建需要 .NET 10 SDK；Android 构建还需要 .NET Android workload
 
 ### 协议与记录
 
-- [MIT License](./LICENSE)
+- [MITNC-1.1（MIT + No Capture）](./LICENSE)：源码可获取协议，非 OSI 认可的开源协议。商业使用仍受协议所列排除条件约束。
+- 此次变更前已按 MIT 发布的版本，继续适用其原有授权：[原 MIT 许可证](https://github.com/1902325620-del/fanorona-tactician/blob/c0a783ae93f5d36210f7f65c4d267bc9f3d24c39/LICENSE)。第三方组件仍按各自原许可授权。
 - [版本维护记录](./CHANGELOG.md)
 - [第三方开源许可](./THIRD_PARTY_NOTICES.md)
 
@@ -176,6 +177,7 @@ The Windows build requires the .NET 10 SDK. The Android build also requires the 
 
 ### License and records
 
-- [MIT License](./LICENSE)
+- [MITNC-1.1 (MIT + No Capture)](./LICENSE): a source-available license, not OSI-approved open source. Commercial use remains permitted subject to its exclusions and conditions.
+- Versions previously released under MIT retain their original grants: [original MIT license](https://github.com/1902325620-del/fanorona-tactician/blob/c0a783ae93f5d36210f7f65c4d267bc9f3d24c39/LICENSE). Third-party components remain under their respective licenses.
 - [Changelog](./CHANGELOG.md)
 - [Third-party notices](./THIRD_PARTY_NOTICES.md)
